@@ -1,45 +1,23 @@
-<p align="center">
-  <img src="header.svg" alt="Alfredo Hernández — Full Stack Developer" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img src="header-light.svg" alt="Alfredo Hernández. ERP with Odoo, AI agents, automation, web and apps.">
+</picture>
 
----
+Software developer specializing in ERP with Odoo, AI agents and business automation. Designs and delivers the systems that companies, schools and institutions operate on every day, from understanding how the business works to production use.
 
-Software architect and full-stack developer focused on enterprise systems, cross-platform mobile applications, and digital commerce infrastructure. Passionate about clean architecture, thoughtful design, and the intersection between technology and real-world operations.
+Agricultural Mechatronics engineer from Universidad Autónoma Chapingo.
 
----
+### Solutions
 
-### Technical Stack
+- **ERP implementation with Odoo:** sales, inventory, purchasing, point of sale, electronic invoicing and customer portals, with custom modules fitted to how each company works.
+- **ERP migration and modernization:** moving a company off a legacy system or onto its own server without losing its history.
+- **AI assistants and agents:** assistants that answer over web, WhatsApp and voice calls, subject-specific tutors, candidate matching and first-round voice interviews.
+- **Automation and integrations:** approval workflows, electronic signature, online payments, automatic WhatsApp notices and reports that generate and send themselves.
+- **Online stores and websites:** catalogs with variants, online payments, real-time shipping quotes and bilingual sites.
+- **Mobile apps and dashboards:** apps published on the App Store and Google Play, with dashboards for the people who run the operation.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | JavaScript (ES6+), Dart, Python, SQL |
-| **Frameworks** | Flutter, Odoo Framework, Node.js |
-| **Backend & Cloud** | PostgreSQL, Supabase, Firebase |
-| **Workflow & Tooling** | Git, Docker, Linear, Pop!_OS |
-| **Design Language** | iOS-inspired aesthetics, translucent UI, frosted glass effects |
-
----
-
-### Current Focus
-
-- **Enterprise Solutions:** Designing, developing, and customizing advanced modules within the Odoo ecosystem for ERP, sales, and logistics.
-- **Mobile Ecosystems:** Architecting performant cross-platform applications with Flutter, emphasizing refined user experience and maintainable codebases.
-- **Digital Commerce:** Implementing end-to-end sales and fulfillment infrastructure that bridges operations, inventory, and customer experience.
-
----
-
-### Development & Collaboration
-
-- Integrating **AI-assisted workflows** (Gemini, Claude) into local development and automation pipelines.
-- Exploring **AgroTech** initiatives and industrial process automation as a bridge between traditional industries and modern software.
-- Specialized in software architecture, product development, and workflow optimization across the full delivery lifecycle.
-- Open to collaboration on ambitious projects involving ERP customization, mobile platforms, or automation systems.
-
----
+Case studies: [alfredoh.com](https://www.alfredoh.com/en/projects/)
 
 ### Contact
 
-- **LinkedIn:** [Alfredo Hernández](https://www.linkedin.com/in/alfredo-hern%C3%A1ndez-hern%C3%A1ndez-356728334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- **Email:** [freddy1104hh@gmail.com](mailto:freddy1104hh@gmail.com)
-
----
+[hi@alfredoh.com](mailto:hi@alfredoh.com)
