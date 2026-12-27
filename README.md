@@ -3,9 +3,9 @@
   <img src="header-light.svg" alt="Alfredo Hernández. ERP with Odoo, AI agents, automation, web and apps.">
 </picture>
 
-Software developer specializing in ERP with Odoo, AI agents and business automation. Designs and delivers the systems that companies, schools and institutions operate on every day, from understanding how the business works to production use.
+Builds the systems that companies, schools and institutions operate on every day: ERP with Odoo, AI agents and business automation, from understanding how the business works to production use.
 
-Agricultural Mechatronics engineer from Universidad Autónoma Chapingo.
+Trained in Agricultural Mechatronics at Universidad Autónoma Chapingo.
 
 ### Solutions
 
