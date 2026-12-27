@@ -5,8 +5,6 @@
 
 Builds the systems that companies, schools and institutions operate on every day: ERP with Odoo, AI agents and business automation, from understanding how the business works to production use.
 
-Trained in Agricultural Mechatronics at Universidad Autónoma Chapingo.
-
 ### Solutions
 
 - **ERP implementation with Odoo:** sales, inventory, purchasing, point of sale, electronic invoicing and customer portals, with custom modules fitted to how each company works.
