@@ -18,4 +18,6 @@ Case studies: [alfredoh.com](https://www.alfredoh.com/en/projects/)
 
 ### Contact
 
-[hi@alfredoh.com](mailto:hi@alfredoh.com)
+- Website: [alfredoh.com](https://www.alfredoh.com/en/)
+- Email: [hi@alfredoh.com](mailto:hi@alfredoh.com)
+- LinkedIn: [linkedin.com/in/alfredohh](https://www.linkedin.com/in/alfredohh)
